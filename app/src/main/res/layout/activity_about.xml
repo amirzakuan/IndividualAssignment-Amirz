@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:id="@+id/ivProfilePicture"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/my_profile"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Student Profile Picture" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Amir Zakuan Bin A Jalil"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2025394657\nProgram: CDCS251 5C\nCourse: ICT-602 MOBILE TECHNOLOGY AND DEVELOPMENT"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How To Use This Application:\n1. Choose the billing Month.\n2. Key in electricity standard units (must be between 1 and 1000).\n3. Slide to assign a percentage rebate (0-5%).\n4. Tap 'Calculate' to save the calculation data offline."
+            android:background="#EFEFEF"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvGithubLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/amirzakuan"
+            android:textColor="#0026FF"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <ImageView
+            android:id="@+id/ivUniversityLogo"
+            android:layout_width="180dp"
+            android:layout_height="80dp"
+            android:src="@drawable/university_logo"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="University Logo" />
+    </LinearLayout>
+</ScrollView>
